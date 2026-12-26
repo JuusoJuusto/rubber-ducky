@@ -3,7 +3,7 @@ title: "BadUSB"
 github: "https://github.com/JuusoJuusto/rubber-ducky"
 description: "A compact, USB flash drive–style device featuring an ESP32-S3 microcontroller with integrated Wi-Fi and Bluetooth connectivity, alongside an onboard microSD card reader for data storage. The device connects directly to a computer via USB and supports USB HID functionality, allowing it to emulate human input devices such as a keyboard or mouse and interact with the connected PC. I am building it to get more experience with pcb's."
 created_at: "2026-12-25"
-total_time: "4h 30m"
+total_time: "6h 54m"
 ---
 ---
 title: "BadUSB"
@@ -50,3 +50,23 @@ Completed the full schematic for **Cheese Tech co.**, wiring up all parts from t
 ![](https://fabricate.hackclub-assets.com/a267c22b5edd18553a5b41a03db2196ac3dd70bef011f8adc83910c200f7aac4/image-png/image.png)
 
 **Total time spent: 2h 12m**
+
+# December 26, 2026 (entry 3): PCB Layout & Routing
+<!-- fabricate:entry 7915 -->
+
+Finished placing the components, routing the traces, and adding custom silkscreen art to the board in EasyEDA.
+
+#### What I Did
+* **Component Placement:** Packed everything into a compact USB-stick form factor with the **USB-A male connector** at the bottom edge, **RESET** and **BOOT** buttons side by side in the middle, and the **ESP32-S3-MINI-1** at the top with the PCB antenna facing outward.
+* **2-Layer Routing:** Routed signals across both the top (red) and bottom (blue) layers using vias to keep the board compact.
+* **Custom Silkscreen:** Added the **Cheese Tech co.** branding, clear `RESET` and `BOOT` button labels, and a custom yellow **rubber ducky** graphic on the top silkscreen.
+
+#### Next Steps
+* Run a final DRC (Design Rule Check)
+* Export Gerbers, BOM, and CPL files for manufacturing.
+
+![](https://fabricate.hackclub-assets.com/d8c6d06652591d14f64e76cd175ef00265e7eef838631313df3596be4aac100e/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/617ea6ee39773992ae5e2b4fcb7f0e55d03738ca3b3b53ad9bbeaa6c02f322b3/image-png/image.png)
+
+**Total time spent: 2h 24m**
